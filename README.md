@@ -38,10 +38,36 @@ The project includes the following analytical charts:
 
 ## 🛠 Tech Stack
 - Python
-- Pandas (Data Processing)
-- Matplotlib (Data Visualization)
+- Pandas
+- Matplotlib
 - Jupyter Notebook
 
 ---
 
-## 📁 Project Structure
+
+---
+
+## ⚙️ Methodology
+1. Data Cleaning and preprocessing
+2. Conversion of timestamps and numeric fields
+3. Aggregation of PnL at trade and daily level
+4. Group-based analysis by coin and trade outcome
+5. Visualization of trends and performance metrics
+
+---
+
+## 📈 Outcome
+This project demonstrates the ability to:
+- Handle real-world trading datasets
+- Perform financial data analysis
+- Extract actionable insights from raw data
+- Build meaningful visualizations for decision-making
+
+---
+
+## 🚀 How to Run
+
+```bash
+pip install pandas matplotlib
+Author
+Baleshwar Gehlot
